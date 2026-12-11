@@ -1,5 +1,7 @@
 # 🦟 Vigilancia epidemiológica del dengue en Ica
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://vigilancia-dengue-ica-bontqsatvynxkmw9sv6eth.streamlit.app/)
 
+**👉 [Ver la app en vivo](https://vigilancia-dengue-ica-bontqsatvynxkmw9sv6eth.streamlit.app/)**
 Dashboard interactivo en Python y Streamlit para analizar casos de dengue por semana y distrito en la provincia de Ica, Perú.
 
 > ⚠️ **Los datos son simulados y tienen fines educativos.** No son estadísticas oficiales ni deben usarse para tomar decisiones de salud pública.
