@@ -1,6 +1,6 @@
 #PROYECTO DE VIGILANCIA EPIDEMIOLOGICA (SISTEMAS INFORMATICOS)
 # Vigilancia epidemiológica del dengue - Ica (DATOS SIMULADOS con fines educativos)
-#Descargamos las librerias necesarias
+#Importamos las librerias necesarias
 import base64
 import numpy as np
 import pandas as pd
